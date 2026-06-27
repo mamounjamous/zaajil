@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="docs/logo/zaajil-primary.png" alt="Zaajil Logo" width="200"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/zaajil-white.png"/>
+    <img src="docs/logo/zaajil-primary.png" alt="Zaajil Logo" width="200"/>
+  </picture>
 </p>
 
 <h1 align="center">Zaajil</h1>
