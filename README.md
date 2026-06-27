@@ -407,9 +407,6 @@ See [LICENSE](./LICENSE) for details.
 [📖 Documentation](./docs/README.md) · [🔌 API Docs](http://localhost:2785/api/docs) · [🐛 Report Bug](https://github.com/mamounjamous/zaajil/issues) · [💡 Request Feature](https://github.com/mamounjamous/zaajil/issues)
 
 <br/>
-
-<sub>Made with ❤️ by <a href="https://github.com/rmyndharis">Yudhi Armyndharis</a> and the Zaajil Community</sub>
-
 </div>
 
 
@@ -417,4 +414,4 @@ See [LICENSE](./LICENSE) for details.
 
 ## Attribution
 
-Zaajil is built on [OpenWA](https://github.com/rmyndharis/OpenWA) by Yudhi Armyndharis, used under the MIT License. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE.md).
+Zaajil is built on [OpenWA](https://github.com/rmyndharis/OpenWA), used under the MIT License. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE.md).
