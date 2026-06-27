@@ -410,6 +410,9 @@ See [LICENSE](./LICENSE) for details.
 [📖 Documentation](./docs/README.md) · [🔌 API Docs](http://localhost:2785/api/docs) · [🐛 Report Bug](https://github.com/mamounjamous/zaajil/issues) · [💡 Request Feature](https://github.com/mamounjamous/zaajil/issues)
 
 <br/>
+
+<sub>Made with ❤️ by <a href="https://github.com/mamounjamous/zaajil">Mamoun Jamous</a> and the Zaajil Community</sub>
+
 </div>
 
 
