@@ -12,8 +12,8 @@ export interface CatalogEntry {
   author?: string;
   license?: string;
   keywords?: string[];
-  minOpenWAVersion?: string;
-  testedOpenWAVersion?: string;
+  minZaajilVersion?: string;
+  testedZaajilVersion?: string;
   releasedAt?: string;
   repoUrl?: string;
   homepage?: string;

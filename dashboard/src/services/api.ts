@@ -709,8 +709,8 @@ export interface CatalogPlugin {
   author?: string;
   license?: string;
   keywords?: string[];
-  minOpenWAVersion?: string;
-  testedOpenWAVersion?: string;
+  minZaajilVersion?: string;
+  testedZaajilVersion?: string;
   homepage?: string;
   download?: string;
   installed: boolean;
