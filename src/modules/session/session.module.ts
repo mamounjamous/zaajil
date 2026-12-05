@@ -3,6 +3,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { Session } from './entities/session.entity';
 import { Message } from '../message/entities/message.entity';
 import { SessionService } from './session.service';
+import { SessionWatchdogService } from './session-watchdog.service';
 import { SessionController } from './session.controller';
 import { WebhookModule } from '../webhook/webhook.module';
 
@@ -11,7 +12,7 @@ import { WebhookModule } from '../webhook/webhook.module';
   // no forwardRef() needed.
   imports: [TypeOrmModule.forFeature([Session, Message], 'data'), WebhookModule],
   controllers: [SessionController],
-  providers: [SessionService],
+  providers: [SessionService, SessionWatchdogService],
   exports: [SessionService],
 })
 export class SessionModule {}
